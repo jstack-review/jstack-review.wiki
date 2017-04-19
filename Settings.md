@@ -4,4 +4,4 @@ Most settings will only take effect after performing a thread dump analysis. The
 
 The _reset settings_ will reset all settings to the default value to clearing the stored settings. For this to take effect you need to reload the page.
 
-* [Collapsed Stack Frames](Collapsed Stack Frames)
+* [[Collapsed Stack Frames|Settings:-Collapsed-Stack-Frames]]
